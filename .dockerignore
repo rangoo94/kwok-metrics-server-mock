@@ -1,0 +1,7 @@
+.git
+docs
+scripts
+test
+deploy
+*.md
+metrics-server-mock
